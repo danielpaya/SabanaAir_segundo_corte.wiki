@@ -256,7 +256,7 @@ Se accedió desde los nodos al servidor mediante navegador web, usando la direcc
 
 ### 6.5 Simulación del flujo de paquetes
 
-Para complementar la validación, se utilizó el modo **Simulation** de Cisco Packet Tracer, el cual permite visualizar la propagación de paquetes en la red y entender el comportamiento interno del intercambio de datos. Cisco describe Packet Tracer como una herramienta de simulación y visualización de redes, y señala que su modo de simulación permite observar la transferencia de datos y la propagación de tráfico a través de la red [4].
+Para complementar la validación, se utilizó el modo **Simulation** de Cisco Packet Tracer, el cual permite visualizar la propagación de paquetes en la red y entender el comportamiento interno del intercambio de datos.
 
 En esta práctica, el modo de simulación se utilizó para observar el intercambio entre nodos, router y servidor durante las pruebas de conectividad. Se identificó que algunos eventos visuales del simulador muestran descartes o marcas de paquete fallido al retorno del tráfico, pero esto no se interpretó como una falla real debido a que:
 
@@ -406,8 +406,6 @@ Aunque la publicación MQTT no fue ejecutada directamente en Packet Tracer, sí 
 [2] E. Gupta et al., “ESP32-Based Dual-Connectivity Data Logger for Continuous Environmental Monitoring for AI Applications,” 2025. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/67915d7c-514c-47a9-ab4a-4aaa68f28fcb.pdf)
 
 [3] R. K. Kodali y B. Sarjerao, “MQTT based Air Quality Monitoring,” 2017. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/MQTT-based-air-quality-monitoring.pdf)
-
-[4] Cisco, *Cisco Packet Tracer Data Sheet*. Cisco Networking Academy. [En línea]. Disponible en: https://www.cisco.com/c/dam/en_us/training-events/netacad/course_catalog/docs/Cisco_PacketTracer_DS.pdf
 
 [5] Espressif Systems, “ESP32 Wi-Fi Driver Overview,” *ESP-IDF Programming Guide*. [En línea]. Disponible en: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/wifi.html
 
