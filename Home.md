@@ -137,26 +137,28 @@ Este esquema permite transmitir múltiples variables en un solo mensaje.
 
 ---
 
-6. Validación en Cisco Packet Tracer
-6.1 Objetivo
+## 6. Validación en Cisco Packet Tracer
+### 6.1 Objetivo
 
 Validar la conectividad entre el nodo IoT, la red inalámbrica y el servidor.
 
-6.2 Topología simulada
+### 6.2 Topología simulada
 
 La simulación incluyó:
 
 Wireless Router (WRT300N)
 Server (servidor central)
 Tablet (nodo IoT simulado)
-6.3 Configuración
+
+### 6.3 Configuración
 SSID: SabanaAir
 Seguridad: WPA2-PSK
 Contraseña: IofT2026
 Red: 192.168.10.0/24
 Gateway: 192.168.10.1
 Servidor: 192.168.10.2
-6.4 Pruebas realizadas
+
+### 6.4 Pruebas realizadas
 Conectividad Wi-Fi
 
 La tablet se conectó exitosamente a la red inalámbrica.
@@ -181,7 +183,7 @@ http://192.168.10.2
 
 Resultado: acceso exitoso al servicio HTTP.
 
-6.5 Limitaciones
+### 6.5 Limitaciones
 
 La versión de Cisco Packet Tracer utilizada no incluye un broker MQTT nativo.
 
@@ -193,7 +195,7 @@ se simula el flujo de datos mediante servicios disponibles.
 
 ---
 
-7. Resultados
+## 7. Resultados
 
 La simulación demuestra que:
 
@@ -206,7 +208,7 @@ Esto valida la arquitectura de conectividad propuesta.
 
 ---
 
-8. Conclusiones
+## 8. Conclusiones
 
 El diseño de conectividad IoT propuesto es funcional y escalable. La integración de Wi-Fi y MQTT permite extender el prototipo hacia una red distribuida de monitoreo ambiental.
 
@@ -216,7 +218,7 @@ El sistema puede evolucionar hacia una implementación real con transmisión de 
 
 ---
 
-9. Referencias
+## 9. Referencias
 
 [1] A. Banks and R. Gupta, "MQTT Version 3.1.1," OASIS Standard, 2014.
 
