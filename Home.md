@@ -207,10 +207,8 @@ Se implementó una topología con:
 - 1 router inalámbrico como gateway;
 - 1 servidor central.
 
-**AQUI VA IMAGEN: topologia.png**
 
-<!-- Imagen sugerida -->
-<!-- ![Topología de la red simulada](imagenes/topologia.png) -->
+![Topología de la red simulada](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/topologia.png?raw=true)
 
 Esta topología sí cumple con la aclaración posterior del profesor, ya que representa una **red de múltiples nodos** y no un único nodo aislado.
 
@@ -225,18 +223,15 @@ La red local se configuró con los siguientes valores:
 - Servidor: `192.168.10.2`
 - Nodos por DHCP: `192.168.10.100`, `192.168.10.102`, `192.168.10.103`
 
-**AQUI VA IMAGEN: Router_configuration.png**
 
-<!-- ![Configuración del router](imagenes/Router_configuration.png) -->
 
-**AQUI VA IMAGEN: tablet_configuration.png**
+![Configuración del router](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/Router_configuration.png?raw=true)
 
-<!-- ![Configuración de un nodo inalámbrico](imagenes/tablet_configuration.png) -->
+![Configuración de un nodo inalámbrico](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/tablet_configuration.png?raw=true)
 
-**AQUI VA IMAGEN OPCIONAL: Server_configuration.png**  
-**Nota:** si se usa esta captura, conviene reemplazarla por una versión donde el gateway aparezca corregido como `192.168.10.1`.
 
-<!-- ![Configuración del servidor](imagenes/Server_configuration.png) -->
+
+![Configuración del servidor](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/Server_configuration.png?raw=true)
 
 ### 6.4 Pruebas realizadas
 
@@ -248,17 +243,16 @@ Se configuraron tres tablets para conectarse al SSID `SabanaAir` con autenticaci
 
 Se ejecutaron pruebas de ping desde los nodos hacia el servidor (`192.168.10.2`), obteniendo respuesta exitosa sin pérdida de paquetes. Esto confirmó la conectividad IP entre los nodos y el servidor a través del gateway.
 
-**AQUI VA IMAGEN: ping.png**
 
-<!-- ![Prueba de ping exitosa](imagenes/ping.png) -->
+
+![Prueba de ping exitosa](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/ping.png?raw=true)
 
 #### 6.4.3 Prueba de acceso a servicio HTTP
 
 Se accedió desde los nodos al servidor mediante navegador web, usando la dirección `http://192.168.10.2`. La carga correcta de la página validó la conectividad a nivel de aplicación.
 
-**AQUI VA IMAGEN: Conexcion_tablet_servidor.png**
 
-<!-- ![Acceso HTTP desde un nodo al servidor](imagenes/Conexcion_tablet_servidor.png) -->
+![Acceso HTTP desde un nodo al servidor](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/Conexcion_tablet_servidor.png?raw=true) 
 
 ### 6.5 Simulación del flujo de paquetes
 
@@ -273,19 +267,10 @@ En esta práctica, el modo de simulación se utilizó para observar el intercamb
 
 En consecuencia, esos eventos se interpretan como parte de la representación simplificada del simulador y no como una falla funcional de la arquitectura.
 
-**AQUI VA VIDEO O GIF: simulacion_flujo_paquetes**
 
-Ejemplo de inserción si el video se sube a YouTube:
 
-```markdown
-[![Ver simulación del flujo de paquetes](imagenes/preview_video.png)](URL_DEL_VIDEO)
-```
+[![Ver simulación del flujo de paquetes](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/imagenes/topologia.png?raw=true)](https://drive.google.com/file/d/1dcKcvRoDjxlwjxayUZa3txI98DyMgN0J/view?usp=sharing)
 
-Ejemplo de inserción si se convierte a GIF:
-
-```markdown
-![Simulación del flujo de paquetes](imagenes/simulacion_flujo_paquetes.gif)
-```
 
 ### 6.6 Dificultades encontradas y solución
 
@@ -411,8 +396,7 @@ La simulación en Cisco Packet Tracer validó satisfactoriamente:
 - el acceso a servicios de aplicación;
 - la viabilidad del flujo de datos dentro de la red.
 
-Aunque la publicación MQTT no fue ejecutada directamente en Packet Tracer, sí fue incorporada de forma explícita en el diseño y en la estrategia de implementación futura sobre ESP32. De esta manera, la entrega cumple con el objetivo central de la actividad: **diseñar y validar el componente de conectividad de la solución IoT del proyecto**.
-
+Aunque la publicación MQTT no fue ejecutada directamente en Packet Tracer, sí fue incorporada de forma explícita en el diseño y en la estrategia de implementación futura sobre ESP32.
 ---
 
 ## 10. Referencias
