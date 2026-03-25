@@ -401,11 +401,11 @@ Aunque la publicación MQTT no fue ejecutada directamente en Packet Tracer, sí 
 
 ## 10. Referencias
 
-[1] V. Barral Vales et al., “Fine Time Measurement for the Internet of Things: A Practical Approach Using ESP32,” IEEE Internet of Things Journal, vol. 9, no. 19, pp. 18305–18316, 2022. [En línea]. Disponible en: [Ver documento](papers/09733026.pdf)
+[1] V. Barral Vales et al., “Fine Time Measurement for the Internet of Things: A Practical Approach Using ESP32,” IEEE Internet of Things Journal, vol. 9, no. 19, pp. 18305–18316, 2022. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/09733026.pdf)
 
-[2] E. Gupta et al., “ESP32-Based Dual-Connectivity Data Logger for Continuous Environmental Monitoring for AI Applications,” 2025. [En línea]. Disponible en: [Ver documento](papers/67915d7c-514c-47a9-ab4a-4aaa68f28fcb.pdf)
+[2] E. Gupta et al., “ESP32-Based Dual-Connectivity Data Logger for Continuous Environmental Monitoring for AI Applications,” 2025. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/67915d7c-514c-47a9-ab4a-4aaa68f28fcb.pdf)
 
-[3] R. K. Kodali y B. Sarjerao, “MQTT based Air Quality Monitoring,” 2017. [En línea]. Disponible en: [Ver documento](papers/MQTT-based-air-quality-monitoring.pdf)
+[3] R. K. Kodali y B. Sarjerao, “MQTT based Air Quality Monitoring,” 2017. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/MQTT-based-air-quality-monitoring.pdf)
 
 [4] Cisco, *Cisco Packet Tracer Data Sheet*. Cisco Networking Academy, consultado en marzo de 2026.
 
