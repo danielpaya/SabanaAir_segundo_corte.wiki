@@ -407,8 +407,8 @@ Aunque la publicación MQTT no fue ejecutada directamente en Packet Tracer, sí 
 
 [3] R. K. Kodali y B. Sarjerao, “MQTT based Air Quality Monitoring,” 2017. [En línea]. Disponible en: [Ver documento](https://github.com/danielpaya/SabanaAir_segundo_corte/blob/main/papers/MQTT-based-air-quality-monitoring.pdf)
 
-[4] Cisco, *Cisco Packet Tracer Data Sheet*. Cisco Networking Academy, consultado en marzo de 2026.
+[4] Cisco, *Cisco Packet Tracer Data Sheet*. Cisco Networking Academy. [En línea]. Disponible en: https://www.cisco.com/c/dam/en_us/training-events/netacad/course_catalog/docs/Cisco_PacketTracer_DS.pdf
 
-[5] Espressif Systems, “ESP32 Wi-Fi Driver Overview,” *ESP-IDF Programming Guide*, consultado en marzo de 2026.
+[5] Espressif Systems, “ESP32 Wi-Fi Driver Overview,” *ESP-IDF Programming Guide*. [En línea]. Disponible en: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/wifi.html
 
-[6] A. Banks y R. Gupta, *MQTT Version 3.1.1*. OASIS Standard, 2014.
+[6] A. Banks y R. Gupta, *MQTT Version 3.1.1*. OASIS Standard, 2014. [En línea]. Disponible en: https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html
