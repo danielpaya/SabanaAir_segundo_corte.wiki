@@ -627,7 +627,7 @@ Por esta razón, aunque la validación se haya realizado en una red local simula
 
 ### 13.1 Roles asignados
 
-- **Daniel Felipe Pallares Klein**: organización de la documentación, revisión de la arquitectura de conectividad, consolidación de la wiki.
+- **Daniel Felipe Pallares Kelin**: organización de la documentación, revisión de la arquitectura de conectividad, consolidación de la wiki.
 - **Juan Sebastián Ulloa Mejía**: construcción y validación de la topología en Cisco Packet Tracer, pruebas de conectividad y recolección de evidencias visuales.
 
 ### 13.2 Coordinación del equipo
@@ -646,7 +646,6 @@ La distribución de trabajo permitió que cada integrante contribuyera directame
 - la **implementación y validación de la topología de red**;
 - la **integración entre la evidencia de simulación y la narrativa de ingeniería**.
 
-Como mejora futura, se recomienda adjuntar formalmente un **acta de reunión** y una breve **coevaluación** del equipo, para fortalecer aún más la evidencia del trabajo colaborativo frente a la rúbrica.
 
 ---
 
