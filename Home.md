@@ -131,6 +131,7 @@ Alternativamente, se propone un modelo basado en JSON:
   "temp": 23.6,
   "estado": "Precaucion"
 }
+```
 
 Este esquema permite transmitir múltiples variables en un solo mensaje.
 
